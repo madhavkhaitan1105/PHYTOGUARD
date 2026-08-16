@@ -94,7 +94,7 @@ The project includes:
 
 ---
 
-## 📊 Performance Visualizations
+##  Performance Visualizations
 
 ### Model Comparison
 
